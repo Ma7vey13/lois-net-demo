@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:"/lois-net-demo/_next/static/chunks/3h9ncejvoyij5.js"
+4:"/lois-net-demo/_next/static/chunks/2pa4m56vh4-5g.js"
+5:"/lois-net-demo/_next/static/chunks/33aalt-pos983.js"
+6:"/lois-net-demo/_next/static/chunks/0vkq31z876i2m.js"
+7:"/lois-net-demo/_next/static/chunks/006930enxwcc8.js"
+8:I[39756,["$3","$4","$5","$6","$7"],"default"]
+9:I[37457,["$3","$4","$5","$6","$7"],"default"]
+e:I[97367,["$3","$4","$5","$6","$7"],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$3","$4","$5","$6","$7"],"$12"]
+14:"MetadataBoundary"
+15:I[97367,["$3","$4","$5","$6","$7"],"$14"]
+16:I[27201,["$3","$4","$5","$6","$7"],"IconMark"]
+b:X
+b:C
+c:X
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8 py-12 md:py-16","children":["$","div",null,{"className":"max-w-3xl","children":[["$","h1",null,{"className":"text-[clamp(1.875rem,1.4rem+1.7vw,2.75rem)]","children":"Политика обработки персональных данных"}],["$","p",null,{"className":"mt-6 rounded-xl bg-[#fff4df] p-5","children":"Черновик. Перед запуском сайта текст должен проверить юрист и утвердить ООО «ЛОИС-нэт»."}],[["$","section","Оператор",{"className":"mt-8","children":[["$","h2",null,{"className":"text-xl","children":"Оператор"}],["$","p",null,{"className":"mt-2 whitespace-pre-line text-body","children":"ООО «ЛОИС-нэт», ОГРН 1095047001389. Московская область, г. Долгопрудный, Лихачёвский проезд, 33, стр. 1. Почта: info@lofisnet.ru, телефон: +7 (985) 686-36-66."}]]}],["$","section","Какие данные и зачем",{"className":"mt-8","children":[["$","h2",null,{"className":"text-xl","children":"Какие данные и зачем"}],["$","p",null,{"className":"mt-2 whitespace-pre-line text-body","children":"Из формы заявки: имя, телефон и адрес. Они нужны, чтобы перезвонить, проверить техническую возможность подключения и подготовить договор. Правовое основание: ваше согласие."}]]}],["$","section","Кому передаются",{"className":"mt-8","children":[["$","h2",null,{"className":"text-xl","children":"Кому передаются"}],["$","p",null,{"className":"mt-2 whitespace-pre-line text-body","children":"Данные из заявки получают только сотрудники оператора. Третьим лицам они передаются, если этого требует закон."}]]}],["$","section","Хранение и защита",{"className":"mt-8","children":[["$","h2",null,{"className":"text-xl","children":"Хранение и защита"}],["$","p",null,{"className":"mt-2 whitespace-pre-line text-body","children":"Данные хранятся на территории России до обработки заявки или отзыва согласия, затем удаляются."}]]}],["$","section","Карты на сайте",{"className":"mt-8","children":[["$","h2",null,{"className":"text-xl","children":"Карты на сайте"}],["$","p",null,{"className":"mt-2 whitespace-pre-line text-body","children":"На страницах «Покрытие» и «Контакты» встроены Яндекс Карты. При их загрузке Яндекс получает технические данные вашего браузера по своим правилам."}]]}],["$","section","Ваши права",{"className":"mt-8","children":[["$","h2",null,{"className":"text-xl","children":"Ваши права"}],["$","p",null,{"className":"mt-2 whitespace-pre-line text-body","children":"Вы можете узнать, какие данные о вас хранятся, исправить их, потребовать удаления или отозвать согласие. Напишите на info@lofisnet.ru. Жалобу можно подать в Роскомнадзор."}]]}]]]}]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$c"}}]]
+1:[["children",{"s":"privacy","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@a","v":"$b","s":"$c"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Политика обработки персональных данных | ЛОИС-нэт"}],["$","meta","1",{"name":"description","content":"Домашний интернет до 800 Мбит/с и цифровое ТВ в Долгопрудном, Икше, Деденево, Яхроме и других населённых пунктах. От 390 ₽ в месяц."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"ЛОИС-нэт: интернет и ТВ на севере Подмосковья"}],["$","meta","4",{"property":"og:description","content":"Домашний интернет до 800 Мбит/с и цифровое ТВ в Долгопрудном, Икше, Деденево, Яхроме и других населённых пунктах. От 390 ₽ в месяц."}],["$","meta","5",{"property":"og:site_name","content":"ЛОИС-нэт"}],["$","meta","6",{"property":"og:locale","content":"ru_RU"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"ЛОИС-нэт: интернет и ТВ на севере Подмосковья"}],["$","meta","10",{"name":"twitter:description","content":"Домашний интернет до 800 Мбит/с и цифровое ТВ в Долгопрудном, Икше, Деденево, Яхроме и других населённых пунктах. От 390 ₽ в месяц."}],["$","link","11",{"rel":"icon","href":"/lois-net-demo/icon.png?icon.3f5tdtl0_0ykg.png","sizes":"512x512","type":"image/png"}],["$","$L16","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$c"}},"u":"$@18","b":"gBz4HV6YW2HHuw3sterxj"}
+10:null
+18:true
+c:300
+c:C
+a:"$undefined"
+17:"$undefined"
+11:"$undefined"
