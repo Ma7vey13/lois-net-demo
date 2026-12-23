@@ -1,4 +1,4 @@
 :HL["/lois-net-demo/_next/static/chunks/0erpi6tg3bubk.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"gBz4HV6YW2HHuw3sterxj","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"F2uU0mdyYD8rX9M2dVvqA","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
