@@ -1,4 +1,4 @@
-:HL["/lois-net-demo/_next/static/chunks/0erpi6tg3bubk.css","style"]
+:HL["/lois-net-demo/_next/static/chunks/2rmukz3q_zmg-.css","style"]
 :HL["/lois-net-demo/_next/static/media/01d917b2efda642a-s.p.0y1w0k24nk0rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/lois-net-demo/_next/static/media/a30037bada340db0-s.p.1i0-tkhmnd6is.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/lois-net-demo/_next/static/media/c50b0495a1ff0f08-s.p.2sla2yow9-9p_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +7,4 @@
 3:[["children",{"s":"speed-test","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"(sections)","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"subscribers","h":64,"c":"$Q2"}]]
-0:{"b":"F2uU0mdyYD8rX9M2dVvqA","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"KyJaCVRpETYIBEyBab0pi","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
